@@ -1,0 +1,34 @@
+{
+  "project": "awesome-fiber",
+  "scope": "A practical, tested guide to building Go APIs with Fiber.",
+  "resources": [
+    {
+      "title": "Fiber documentation",
+      "url": "https://docs.gofiber.io/",
+      "kind": "documentation",
+      "note": "Primary entry point.",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "title": "Application API",
+      "url": "https://docs.gofiber.io/api/app/",
+      "kind": "documentation",
+      "note": "Use for the guided exercise.",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "title": "Testing patterns",
+      "url": "https://docs.gofiber.io/blog/fiber-v3-testing-patterns/",
+      "kind": "documentation",
+      "note": "Use while writing or testing the example.",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "title": "Fiber source",
+      "url": "https://github.com/gofiber/fiber",
+      "kind": "source",
+      "note": "Inspect releases and implementation details.",
+      "reviewed": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: Resource proposal
+description: Suggest an official or primary resource
+title: "resource: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: HTTPS URL
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: What problem does it solve?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked for duplicates and removed tracking parameters.
+          required: true
